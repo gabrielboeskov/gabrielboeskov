@@ -1,19 +1,53 @@
 # Virtual environment
 venv/
+env/
 
 # Python cache
-**pycache**/
+__pycache__/
 *.pyc
+*.pyo
+*.egg-info/
+.eggs/
 
 # VS Code settings
 .vscode/
+*.code-workspace
+
+# IDEs
+.idea/
+*.swp
+*.swo
+*~
 
 # Environment variables
 .env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_backup
 
 # Data files
-data/
+data/*.db
+data/*.csv
 *.csv
 
-#Personal Info
-Info
+# Generated reports
+reports/*.html
+reports/*.md
+
+# Logs
+*.log
+stock_workflow.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal Info
+Info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/

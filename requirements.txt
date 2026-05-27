@@ -10,3 +10,21 @@ multitasking==0.0.11
 peewee==3.18.1
 beautifulsoup4==4.13.4
 html5lib==1.1
+
+# Machine Learning
+scikit-learn==1.5.0
+xgboost==2.0.3
+
+# Analysis & Notebooks
+jupyter==1.0.0
+jupyter-lab==4.1.6
+matplotlib==3.8.4
+seaborn==0.13.1
+
+# NLP for semantic analysis
+nltk==3.8.1
+spacy==3.7.2
+
+# Utilities
+python-dotenv==1.0.0
+tqdm==4.66.2
